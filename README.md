@@ -1,22 +1,24 @@
 <h1 align="center" dir="auto">👋 Hi, I’m Agile Passionate Creative Developer</h1>
 
 <p align="center">
-  <h3 align="center">AI/ML Engineer | Deep Learning Specialist | Multi-Platform Innovator</h3>
+  <h3 align="center">Blockchain Engineer | Full-Stack Architect | AI/ML Developer</h3>
 
 ![github contribution grid snake animation](https://raw.githubusercontent.com/nftknight/nftknight/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![github contribution grid snake animation](https://raw.githubusercontent.com/nftknight/nftknight/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
-- 🤖 Specialize in developing <strong>end-to-end AI solutions</strong> from model design and training to deployment and <strong>real-time inference</strong>.<br>
+- 🔗 Specializing in <strong>blockchain engineering</strong>, with a primary focus on Solana and experience across Ethereum and Bitcoin.<br>
 
-- 🧠 Exploring cutting-edge domains like <strong>LLMs</strong>, <strong>computer vision</strong>, <strong>NLP</strong>, <strong>agentic AI</strong>, and <strong>autonomous systems</strong>.<br>
+- 🌐 Building <strong>end-to-end web and mobile applications</strong>, from UI/UX design and architecture to development and production deployment..<br>
 
-- 🔗 Integrating AI into <strong>interactive applications</strong>, <strong>immersive 3D environments</strong>, and <strong>decentralized platforms</strong>.<br>
+- ⚡ Developing scalable backend services, distributed systems, and decentralized applications.<br>
 
-- 💡 Passionate about <strong>open source</strong>, <strong>emerging tech</strong>, and collaborating on <strong>groundbreaking AI projects</strong>.<br>
+- 🤖 Expanding my expertise in <strong>AI/ML</strong>, with a focus on intelligent applications, LLMs, and automation.<br>
 
-- 📚 Lifelong learner in <strong>AI research</strong>, personal development, and <strong>financial systems</strong>.<br>
+- 🛠️ Bringing together <strong>blockchain</strong>, <strong>full-stack development</strong>, and <strong>artificial intelligence</strong> to solve real-world problems.<br>
 
-- ⚡ Motto: "<em>What you do today can improve all of your tomorrows.</em>" — especially when I am building the future with <strong>AI</strong>.
+- 💡 Interested in open-source collaboration, emerging technologies, and software architecture.
+
+- 🐺 Philosophy: <i>Think independently. Build deliberately. Improve continuously</i>.
 
 <h4 align="center">
  Let's innovate together → 🛒 Fork a project, 🌟 star a repo, or 📞 reach out
