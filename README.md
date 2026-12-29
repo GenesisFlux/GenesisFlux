@@ -1,20 +1,20 @@
-<h1 align="center" dir="auto">👋 Hi, I’m Agile Passionate Creative Developer</h1>
+<h1 align="center" dir="auto">👋 Hey, I'm Genesis 🐺</h1>
 
 <p align="center">
-  <h3 align="center">Blockchain Engineer | Full-Stack Architect | AI/ML Developer</h3>
+  <h3 align="center">Senior Blockchain Engineer | Full-Stack Developer | AI Enthusiast</h3>
 
 ![github contribution grid snake animation](https://raw.githubusercontent.com/nftknight/nftknight/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![github contribution grid snake animation](https://raw.githubusercontent.com/nftknight/nftknight/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
-- 🔗 Specializing in <strong>blockchain engineering</strong>, with a primary focus on Solana and experience across Ethereum and Bitcoin.<br>
+- 🔗 Specializing in <strong>Solana development</strong>, with a focus on on-chain programs, decentralized applications, and high-performance transaction processing.<br>
 
-- 🌐 Building <strong>end-to-end web and mobile applications</strong>, from UI/UX design and architecture to development and production deployment..<br>
+- ⚡ Building <strong>DeFi applications</strong>, <strong>trading infrastructure</strong>, and <strong>blockchain integrations</strong> across Solana and Ethereum.<br>
 
-- ⚡ Developing scalable backend services, distributed systems, and decentralized applications.<br>
+- ₿ Working with <strong>Bitcoin infrastructure</strong>, wallet integrations, transaction processing, and on-chain data analysis.<br>
 
-- 🤖 Expanding my expertise in <strong>AI/ML</strong>, with a focus on intelligent applications, LLMs, and automation.<br>
+- 🌐 Designing, developing, and deploying <strong>full-stack web and mobile applications</strong> from concept to production.
 
-- 🛠️ Bringing together <strong>blockchain</strong>, <strong>full-stack development</strong>, and <strong>artificial intelligence</strong> to solve real-world problems.<br>
+- 🤖 Exploring <strong>AI/ML</strong>, <strong>intelligent automation</strong>, and <strong>AI-powered blockchain applications</strong>.<br>
 
 - 💡 Interested in open-source collaboration, emerging technologies, and software architecture.
 
